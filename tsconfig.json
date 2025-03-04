@@ -30,7 +30,8 @@
     "baseUrl": "./",
     "target": "es6",
     "noUnusedLocals": true,
-    "noUnusedParameters": true
+    "noUnusedParameters": true,
+    "strictNullChecks": true
   },
   "include": [
     "next-env.d.ts",
